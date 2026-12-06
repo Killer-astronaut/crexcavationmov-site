@@ -36,4 +36,5 @@ Hosted free on **GitHub Pages** from this repo, the same way getlokei.com is.
 - Domain `crexcavationmov.com` is managed at **Turbify** (Domain Control Panel → DNS).
 - Website records: `A @` → GitHub Pages (`185.199.108.153`, `.109`, `.110`, `.111`) and `CNAME www` → `killer-astronaut.github.io`.
 - **Never change the MX records or the `mail` CNAME.** They run C&R's Turbify Business Email.
-- Quote requests go through FormSubmit to `c.r.excavation11@gmail.com`.
+- Quote requests go through FormSubmit to `c.r.excavation11@gmail.com` and `info@crexcavationmov.com` (`ALERT_EMAILS` in `index.html`).
+- Business Email (Turbify Email Control Panel): 1 mailbox, `info@crexcavationmov.com` (display name "C and R Excavation LLC"; Turbify doesn't allow "&"). Planned aliases into the same inbox: `carl@`, `rex@`, `codi@`. Webmail: https://mail.turbify.com/login

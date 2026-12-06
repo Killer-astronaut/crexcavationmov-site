@@ -789,17 +789,14 @@
 (function(){
   // ================= QUOTE ALERT SETUP =================
   // Every quote request is emailed to ALL addresses below at the same time.
-  // The team is planning to share the company inbox, so only that address is set.
-  // To also alert someone's own inbox, put their email in one of the blank slots.
-  // Sent through FormSubmit (formsubmit.co), which is free and needs no account:
-  //  1. Fill in Rex's and Codi's emails below and publish the site.
-  //  2. Send one test request. FormSubmit emails the FIRST address an
-  //     "Activate form" link. Click it once. From then on every request
-  //     goes to all three inboxes at the same time.
+  // Sent through FormSubmit (formsubmit.co), which is free and needs no account.
+  // FormSubmit sends a one-time "Activate form" link to the FIRST address;
+  // after it's clicked, every request also goes to the others (as CC).
+  // carl@, rex@ and codi@crexcavationmov.com are aliases of info@, so they
+  // receive these too without being listed here.
   var ALERT_EMAILS = [
-    "c.r.excavation11@gmail.com", // Carl Lott Jr: Owner / CEO
-    "",                           // Rex Sowards: Owner Operator
-    ""                            // Codi Patterson: Owner / President of Operations
+    "c.r.excavation11@gmail.com", // Company Gmail (gets the activation email)
+    "info@crexcavationmov.com"    // Shared company inbox (Turbify Business Email)
   ];
   // ======================================================
 
