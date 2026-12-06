@@ -28,13 +28,13 @@ Hosted free on **GitHub Pages** from this repo, the same way getlokei.com is.
 
 ## Common edits (all in `index.html`)
 - **Phone numbers:** search for `tel:+1` and the number text; each number appears in the header, hero, team section, contact list and footer.
-- **Quote alert emails:** `ALERT_EMAILS` near the bottom. The first address gets FormSubmit's one-time "Activate Form" email.
+- **Quote form:** `FORM_ENDPOINT` near the bottom (Formspree). Change who gets the emails in Formspree, not in the code. `ALERT_EMAILS` is only the backup "Email my request" button.
 - **Service-size choices on the form:** the `SIZES` list near the bottom.
 - **Job photos:** add the image file, then swap it into a service card (see `.svc-photo` on the Excavation card).
 
 ## Domain and email (Turbify)
 - Domain `crexcavationmov.com` is managed at **Turbify** (Domain Control Panel → DNS).
-- Website records: `A @` → GitHub Pages (`185.199.108.153`, `.109`, `.110`, `.111`) and `CNAME www` → `killer-astronaut.github.io`.
+- Website records: `A @` → GitHub Pages `185.199.108.153` (Turbify allows only one `@` A record) and `CNAME www` → `killer-astronaut.github.io`.
 - **Never change the MX records or the `mail` CNAME.** They run C&R's Turbify Business Email.
-- Quote requests go through FormSubmit to `c.r.excavation11@gmail.com` and `info@crexcavationmov.com` (`ALERT_EMAILS` in `index.html`).
+- Quote requests go to C&R's **Formspree** form "Website quote requests" (`https://formspree.io/f/xgayedyr`, account c.r.excavation11@gmail.com). Recipients are set in Formspree; every request is also saved there under Submissions.
 - Business Email (Turbify Email Control Panel): 1 mailbox, `info@crexcavationmov.com` (display name "C and R Excavation LLC"; Turbify doesn't allow "&"). Planned aliases into the same inbox: `carl@`, `rex@`, `codi@`. Webmail: https://mail.turbify.com/login

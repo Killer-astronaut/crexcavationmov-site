@@ -798,15 +798,15 @@
 
 <script>
 (function(){
-  // ================= QUOTE ALERT SETUP =================
-  // Every quote request is emailed to ALL addresses below at the same time.
-  // Sent through FormSubmit (formsubmit.co), which is free and needs no account.
-  // FormSubmit sends a one-time "Activate form" link to the FIRST address;
-  // after it's clicked, every request also goes to the others (as CC).
-  // carl@, rex@ and codi@crexcavationmov.com are aliases of info@, so they
-  // receive these too without being listed here.
+  // ================= QUOTE REQUEST SETUP =================
+  // Requests go to C&R's Formspree form "Website quote requests"
+  // (account: c.r.excavation11@gmail.com, sign in at formspree.io).
+  // Who gets the emails is set in Formspree, not here. Every request is also
+  // saved in the Formspree dashboard under Submissions.
+  var FORM_ENDPOINT = "https://formspree.io/f/xgayedyr";
+  // Only used for the "Email my request" button if Formspree can't be reached.
   var ALERT_EMAILS = [
-    "c.r.excavation11@gmail.com", // Company Gmail (gets the activation email)
+    "c.r.excavation11@gmail.com", // Company Gmail
     "info@crexcavationmov.com"    // Shared company inbox (Turbify Business Email)
   ];
   // ======================================================
@@ -957,16 +957,13 @@
     if (data.get('website')) return; // honeypot filled: likely a bot
     data.delete('website');
 
-    // FormSubmit options: one email to the first address, CC'd to the rest at the same moment.
+    // Formspree options: the email subject, and Reply goes to the customer if they gave an email.
     data.append('_subject', 'New quote request: ' + data.get('service') + ' (' + data.get('location') + ')');
-    if (recipients.length > 1) data.append('_cc', recipients.slice(1).join(','));
-    data.append('_template', 'table');
-    data.append('_captcha', 'false');
     if (data.get('email')) data.append('_replyto', data.get('email'));
 
     next.disabled = true; next.textContent = 'Sending…';
-    fetch('https://formsubmit.co/ajax/' + encodeURIComponent(recipients[0]), {method:'POST', body:data, headers:{'Accept':'application/json'}})
-      .then(function(r){ return r.json().then(function(j){ if (!r.ok || String(j.success) !== 'true') throw j; }); })
+    fetch(FORM_ENDPOINT, {method:'POST', body:data, headers:{'Accept':'application/json'}})
+      .then(function(r){ return r.json().then(function(j){ if (!r.ok || j.ok !== true) throw j; }); })
       .then(done)
       .catch(function(){ sendFailed(data); });
   });
