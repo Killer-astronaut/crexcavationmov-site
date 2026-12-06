@@ -1,0 +1,6 @@
+# Old page addresses from the previous site, sent to the matching section.
+# Works on Netlify and Cloudflare Pages. /privacy and /quote are real pages.
+/services       /#services   301
+/our-work       /#services   301
+/about          /#team       301
+/service-area   /#area       301
