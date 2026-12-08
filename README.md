@@ -30,6 +30,8 @@ Hosted free on **GitHub Pages** from this repo, the same way getlokei.com is.
 - **Phone numbers:** search for `tel:+1` and the number text; each number appears in the header, hero, team section, contact list and footer.
 - **Quote form:** `FORM_ENDPOINT` near the bottom (Formspree). Change who gets the emails in Formspree, not in the code. `ALERT_EMAILS` is only the backup "Email my request" button.
 - **Service-size choices on the form:** the `SIZES` list near the bottom.
+- **Christmas theme (frost, snow, lights on the slogan):** on while `<body class="holiday">`. To turn it off after the holidays, change that line to `<body>` and push. Everything for it sits between the `HOLIDAY THEME` comments.
+- **Winter tree removal note:** the `<p class="winter">` line under the services. Delete it in spring.
 - **Job photos:** add the image file, then swap it into a service card (see `.svc-photo` on the Excavation card).
 
 ## Domain and email (Turbify)
