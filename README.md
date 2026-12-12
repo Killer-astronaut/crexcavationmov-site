@@ -31,7 +31,6 @@ Hosted free on **GitHub Pages** from this repo, the same way getlokei.com is.
 - **Quote form:** `FORM_ENDPOINT` near the bottom (Formspree). Change who gets the emails in Formspree, not in the code. `ALERT_EMAILS` is only the backup "Email my request" button.
 - **Service-size choices on the form:** the `SIZES` list near the bottom.
 - **Christmas theme (frost, snow, lights on the slogan):** on while `<body class="holiday">`. To turn it off after the holidays, change that line to `<body>` and push. Everything for it sits between the `HOLIDAY THEME` comments.
-- **Winter tree removal card:** the `<div class="services-extra">` block right under the services (the small Tree Removal card). Delete that block in spring. Its tree is green with twinkling ornaments while the Christmas theme is on, and plain yellow without it.
 - **Job photos:** add the image file, then swap it into a service card (see `.svc-photo` on the Excavation card).
 
 ## Domain and email (Turbify)
