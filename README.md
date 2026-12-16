@@ -1,6 +1,6 @@
 # crexcavationmov.com
 
-Website for **C&R Excavation LLC** (Huntington, WV). Plain HTML, no build step.
+Website for **C&R Land Solutions LLC (formerly C&R Excavation LLC)** (Huntington, WV). Plain HTML, no build step.
 Hosted free on **GitHub Pages** from this repo, the same way getlokei.com is.
 
 ## Making an edit
@@ -21,7 +21,7 @@ Hosted free on **GitHub Pages** from this repo, the same way getlokei.com is.
 | `privacy.html` | Privacy policy (`/privacy`) |
 | `quote.html` | Forwards old `/quote?service=…` links to the form with that service picked |
 | `logo-badge.png`, `hero-excavator.jpg`, `excavator-card.jpg` | Images |
-| `share-image.jpg` | The picture shown when someone texts or posts the link |
+| `share-land.jpg` | The picture shown when someone texts or posts the link |
 | `sitemap.xml`, `robots.txt` | For Google. Submit the sitemap in Google Search Console |
 | `CNAME` | Tells GitHub Pages the custom domain. **Don't delete it** |
 | `_redirects` | Netlify-only old-page redirects. GitHub ignores it; kept in case the site moves |
@@ -38,4 +38,4 @@ Hosted free on **GitHub Pages** from this repo, the same way getlokei.com is.
 - Website records: `A @` → GitHub Pages `185.199.108.153` (Turbify allows only one `@` A record) and `CNAME www` → `killer-astronaut.github.io`.
 - **Never change the MX records or the `mail` CNAME.** They run C&R's Turbify Business Email.
 - Quote requests go to C&R's **Formspree** form "Website quote requests" (`https://formspree.io/f/xgayedyr`, account c.r.excavation11@gmail.com). Recipients are set in Formspree; every request is also saved there under Submissions.
-- Business Email (Turbify Email Control Panel): 1 mailbox, `info@crexcavationmov.com` (display name "C and R Excavation LLC"; Turbify doesn't allow "&"). Planned aliases into the same inbox: `carl@`, `rex@`, `codi@`. Webmail: https://mail.turbify.com/login
+- Business Email (Turbify Email Control Panel): 1 mailbox, `info@crexcavationmov.com` (display name "C and R Excavation LLC"; Turbify doesn't allow "&"). Planned aliases into the same inbox: `carl@`, `codi@` (the `rex@` alias should be removed: Rex is no longer with the company). Webmail: https://mail.turbify.com/login
